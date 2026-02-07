@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TLINK Internet Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#00d9ff;
+  --bg:#050a15;
+  --card:#0b1324;
+  --accent:#00ff9f;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  margin:0;
+  background:var(--bg);
+  color:#fff;
+  scroll-behavior:smooth;
+}
+
+header{
+  background:linear-gradient(120deg,#020617,#0f1b38);
+  padding:25px;
+  text-align:center;
+  font-size:26px;
+  font-weight:700;
+  letter-spacing:1px;
+  border-bottom:1px solid #112;
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  background:#070e1c;
+  padding:12px;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+nav a{
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+
+nav a:hover{color:#fff;}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:15px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:16px;
+  padding:18px;
+  margin-bottom:18px;
+  border:1px solid #111b33;
+  transition:.3s;
+  position:relative;
+  overflow:hidden;
+}
+
+.card:hover{
+  border-color:var(--primary);
+  transform:translateY(-3px);
+}
+
+.card:before{
+  content:'';
+  position:absolute;
+  top:-50%;left:-50%;
+  width:200%;height:200%;
+  background:radial-gradient(circle,rgba(0,217,255,.1),transparent 60%);
+}
+
+h2{
+  color:var(--primary);
+  margin-top:5px;
+}
+
+.price{
+  color:var(--accent);
+  font-weight:bold;
+}
+
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  background:linear-gradient(120deg,var(--primary),#0084ff);
+  color:#000;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:10px;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+.fab{
+  position:fixed;
+  bottom:15px;
+  right:15px;
+  background:#0084ff;
+  padding:14px 16px;
+  border-radius:50px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  box-shadow:0 0 12px rgba(0,0,0,.3);
+}
+
+footer{
+  text-align:center;
+  padding:15px;
+  font-size:13px;
+  opacity:.8;
+}
+</style>
+</head>
+<body>
+
+<header>TLINK INTERNET SERVICES</header>
+
+<nav>
+  <a href="#bundle1">Bundle 1</a>
+  <a href="#bundle2">Bundle 2</a>
+  <a href="#bundle3">Bundle 3</a>
+  <a href="#bundle4">Bundle 4</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="bundle1">
+<h2>BUNDLE 1 – VOUCHER / TICKET (PERSONAL USE)</h2>
+<ul>
+<li>Installation Fee: <span class="price">1500</span></li>
+<li>20 – 6 Hours per Phone</li>
+<li>100 – 7 Days per Phone</li>
+<li>350 – 1 Month per Phone</li>
+</ul>
+<a class="btn" href="https://m.me/joweemonteza">AVAIL NOW</a>
+</div>
+
+<div class="card" id="bundle2">
+<h2>BUNDLE 2 – VOUCHER TICKET BUSINESS</h2>
+<ul>
+<li>Installation Fee: <span class="price">1500</span></li>
+<li>Machine for Ticket
+  <ul>
+    <li>Basic Setup 4,999 (5–25 clients)</li>
+    <li>Upgraded Setup 9,999 (50–250 clients)</li>
+  </ul>
+</li>
+<li>1,500 per month (No Private)</li>
+<li>1,999 per month (With Private)</li>
+<li class="price">Total Cost Basic: 4,999 + Monthly</li>
+<li class="price">Total Cost Upgraded: 9,999 + Monthly</li>
+</ul>
+<a class="btn" href="https://m.me/joweemonteza">GET BUSINESS SETUP</a>
+</div>
+
+<div class="card" id="bundle3">
+<h2>BUNDLE 3 – PRIVATE INTERNET</h2>
+<ul>
+<li>Installation: 1500</li>
+<li>Monthly: 1599</li>
+<li class="price">Total Down Payment: 3099</li>
+</ul>
+<a class="btn" href="https://m.me/joweemonteza">APPLY FOR PRIVATE</a>
+</div>
+
+<div class="card" id="bundle4">
+<h2>BUNDLE 4 – VENDO BUSINESS</h2>
+
+<h3>No Private</h3>
+<ul>
+<li>Installation: 1500</li>
+<li>Basic Setup 15,000 – Not 5G</li>
+<li>Upgraded Setup 18,000 – 5G</li>
+<li>Monthly: 1800</li>
+<li class="price">Down: 18,300 / 21,300</li>
+</ul>
+
+<h3>With Private</h3>
+<ul>
+<li>Basic Setup 16,000 – Not 5G</li>
+<li>Upgraded Setup 19,000 – 5G</li>
+<li>Monthly: 1,999</li>
+<li class="price">Down: 19,499 / 22,499</li>
+</ul>
+
+<a class="btn" href="https://m.me/joweemonteza">START VENDO BUSINESS</a>
+</div>
+
+<div class="card" id="contact">
+<h2>Contact Us</h2>
+<p>Click any button to message us directly on Messenger for fast activation.</p>
+<p class="price">Facebook Messenger: joweemonteza</p>
+</div>
+
+</div>
+
+<a class="fab" href="https://m.me/joweemonteza">Chat on Messenger</a>
+
+<footer>
+© 2025 TLINK Internet Services – Fast • Reliable • Affordable
+</footer>
+
+</body>
+</html>
